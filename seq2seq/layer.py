@@ -1,6 +1,6 @@
 import torch.nn as nn
 import torch
-
+import math
 
 class Encoder(nn.Module):
     def __init__(self, input_dim, emb_dim, hidden_dim, n_layers):
@@ -71,5 +71,4 @@ class Seq2SeqModel(nn.Module):
                     break
                 input = torch.tensor([[top1]]).to(self.device)
             return output_sequence
-
 
